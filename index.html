@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gio Vince Lingaya - BS Information Technology Student | Full-Stack Developer | UI/UX Enthusiast" />
+  <title>Gio Lingaya — IT Student Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== CURSOR ===== -->
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-follower" aria-hidden="true"></div>
+
+<!-- ===== PRELOADER ===== -->
+<div id="preloader" role="status" aria-label="Loading portfolio">
+  <div class="preloader-logo">GL.</div>
+  <div class="preloader-bar-wrap">
+    <div class="preloader-bar"></div>
+  </div>
+  <div class="preloader-pct">0%</div>
+</div>
+
+<!-- ===== SCROLL PROGRESS ===== -->
+<div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <a href="#home" class="nav-logo" aria-label="Home">Student Profile</a>
+
+  <ul class="nav-links" role="list">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#certificates">Certs</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+
+  <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#certificates">Certificates</a>
+  <a href="#resume">Resume</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="home" aria-label="Hero">
+  <div class="hero-bg">
+    <div class="hero-gradient"></div>
+    <div class="hero-gradient-2"></div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="eyebrow">
+        <span class="dot"></span>
+        Available for opportunities
+      </div>
+
+      <h1 class="hero-name">
+        Hi, I'm<br>
+        <span>Gio Lingaya</span>
+      </h1>
+
+      <p class="hero-typed-wrap">
+        <span id="typed-text"></span>
+      </p>
+
+      <blockquote class="hero-quote">
+        "Code is the closest thing to a superpower that humans have."
+      </blockquote>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket" aria-hidden="true"></i>
+          <span>View Projects</span>
+        </a>
+        <a href="assets/resume/resume.pdf" class="btn btn-secondary" download aria-label="Download Resume PDF">
+          <i class="fas fa-download" aria-hidden="true"></i>
+          <span>Download Resume</span>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number" data-count="4" data-suffix="+">0+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="8" data-suffix="+">0+</div>
+          <div class="stat-label">Technologies</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="2" data-suffix=" yrs">0</div>
+          <div class="stat-label">Coding Experience</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-photo-wrap" data-tilt>
+        <div class="hero-photo-ring" aria-hidden="true"></div>
+        <div class="hero-photo" role="img" aria-label="Photo of Gio Lingaya">
+          <!-- Replace src with your actual photo -->
+          <img src="assets/images/profile.jpg" alt="Photo of Gio Lingaya">
+        </div>
+
+        <div class="hero-badge hero-badge-2" aria-label="Student badge">
+          <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+          <div class="hero-badge-text">
+            <strong>BSIT Student</strong>
+            <span>2nd Year</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-mouse">
+      <div class="scroll-wheel"></div>
+    </div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" aria-label="About Me">
+  <div class="max-container">
+    <div class="about-grid">
+      <!-- Photo card -->
+      <div class="about-photo-card" data-aos="fade-right">
+        <div class="about-img-wrap" role="img" aria-label="Profile photo of Gio Lingaya">
+          <!-- Replace with your actual image: <img src="assets/images/about.jpg" alt="Gio Lingaya" /> -->
+          <img src="assets/images/photo.jpg" alt="Photo of Gio Lingaya">
+        </div>
+        <div class="about-img-badge">
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Bislig City, Philippines
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div data-aos="fade-left">
+        <div class="section-eyebrow">About Me</div>
+        <h2 class="section-title">Who I Am &amp; <span>What I Do</span></h2>
+
+        <p class="about-bio">
+          I'm <strong>Gio Lingaya</strong>, a passionate second-year BS Information Technology student dedicated to building beautiful, functional digital experiences. I thrive at the intersection of design and technology, turning ideas into clean, efficient code.
+        </p>
+        <p class="about-bio">
+          When I'm not studying or coding, I explore the latest trends in UI/UX design, contribute to open-source projects, and mentor fellow students in programming fundamentals.
+        </p>
+
+        <div class="about-info-grid" role="list">
+          <div class="info-item" role="listitem">
+            <div class="info-label">Full Name</div>
+            <div class="info-value">Gio Vince L. Lingaya</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-label">Age</div>
+            <div class="info-value">20 years old</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-label">Course</div>
+            <div class="info-value">BS Information Technology</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-label">Year Level</div>
+            <div class="info-value">2nd Year, 3rd Sem</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-label">University/College</div>
+            <div class="info-value">De La Salle John Bosco College</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-label">Status</div>
+            <div class="info-value" style="color:#22C55E;">Open to Opportunities</div>
+          </div>
+        </div>
+
+        <div class="about-goals">
+          <h4><i class="fas fa-bullseye" aria-hidden="true"></i> Career Goals</h4>
+          <p>My goal is to become a full-stack developer who builds scalable, user-centric applications that solve real-world problems. I aspire to join an innovative tech company where I can grow, collaborate, and make a meaningful impact through software.</p>
+        </div>
+
+        <div class="about-counters">
+          <div class="counter-card">
+            <div class="counter-num" data-count="4" data-suffix="+">0+</div>
+            <div class="counter-label">Projects Completed</div>
+          </div>
+          <div class="counter-card">
+            <div class="counter-num" data-count="5" data-suffix="+">0+</div>
+            <div class="counter-label">Certificates Earned</div>
+          </div>
+          <div class="counter-card">
+            <div class="counter-num" data-count="300" data-suffix="+">0+</div>
+            <div class="counter-label">Hours of Coding</div>
+          </div>
+        </div>
+
+        <div style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-envelope" aria-hidden="true"></i> Get in Touch
+          </a>
+          <a href="#projects" class="btn btn-secondary">
+            <i class="fas fa-folder-open" aria-hidden="true"></i> See My Work
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education" aria-label="Educational Background">
+  <div class="max-container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-eyebrow">Education</div>
+      <h2 class="section-title">My Academic <span>Journey</span></h2>
+      <p class="section-subtitle">Each chapter of my education has shaped my skills, perspective, and passion for technology.</p>
+    </div>
+
+    <div class="timeline" role="list">
+
+      <div class="timeline-item" data-aos="fade-up" role="listitem">
+        <div class="tl-content">
+          <div class="tl-level">Elementary School</div>
+          <div class="tl-school">Mangagoy East Elementary School</div>
+          <div class="tl-achievement">Graduated Elementary</div>
+        </div>
+        <div class="tl-dot">
+          <div class="tl-dot-inner"><i class="fas fa-school" aria-hidden="true"></i></div>
+        </div>
+        <div class="tl-meta">
+          <span class="tl-year">2012 – 2018</span>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="100" role="listitem">
+        <div class="tl-meta">
+          <span class="tl-year">2018 – 2022</span>
+        </div>
+        <div class="tl-dot">
+          <div class="tl-dot-inner"><i class="fas fa-book" aria-hidden="true"></i></div>
+        </div>
+        <div class="tl-content">
+          <div class="tl-level">Junior High School</div>
+          <div class="tl-school">De La Salle John Bosco College</div>
+          <div class="tl-achievement">Completed Junior High School</div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="200" role="listitem">
+        <div class="tl-content">
+          <div class="tl-level">Senior High School · STEM</div>
+          <div class="tl-school">De La Salle John Bosco College</div>
+          <div class="tl-achievement">With Honor (3rd Quarter) · 2023</div>
+        </div>
+        <div class="tl-dot">
+          <div class="tl-dot-inner"><i class="fas fa-laptop" aria-hidden="true"></i></div>
+        </div>
+        <div class="tl-meta">
+          <span class="tl-year">2022 – 2024</span>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="300" role="listitem">
+        <div class="tl-meta">
+          <span class="tl-year">2024 – 2025</span>
+        </div>
+        <div class="tl-dot">
+          <div class="tl-dot-inner"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+        </div>
+        <div class="tl-content">
+          <div class="tl-level">1st Year College · BS Information Technology</div>
+          <div class="tl-school">Cebu Institute of Technology University</div>
+          <div class="tl-achievement">Dean's Lister · Academic Awardee · 2024–2025</div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="400" role="listitem">
+        <div class="tl-content">
+          <div class="tl-level">2nd Year College · BS Information Technology</div>
+          <div class="tl-school">De La Salle John Bosco College</div>
+          <div class="tl-achievement">Honorable Mention · 2026</div>
+        </div>
+        <div class="tl-dot">
+          <div class="tl-dot-inner"><i class="fas fa-award" aria-hidden="true"></i></div>
+        </div>
+        <div class="tl-meta">
+          <span class="tl-year">2025 – Present</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" aria-label="Skills">
+  <div class="max-container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-eyebrow">Skills</div>
+      <h2 class="section-title">What I Know &amp; <span>How I Work</span></h2>
+      <p class="section-subtitle">A snapshot of my technical toolkit and the soft skills that help me collaborate and deliver.</p>
+    </div>
+
+    <div class="skills-wrapper">
+
+      <!-- Programming Languages -->
+      <div data-aos="fade-up">
+        <h3 class="skills-group-title"><i class="fas fa-code" aria-hidden="true"></i> Programming Languages</h3>
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fab fa-html5"></i></div><div class="skill-name">HTML5</div></div><span class="skill-pct">90%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div></div>
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fab fa-css3-alt"></i></div><div class="skill-name">CSS3</div></div><span class="skill-pct">85%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fab fa-js-square"></i></div><div class="skill-name">JavaScript</div></div><span class="skill-pct">80%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fab fa-php"></i></div><div class="skill-name">PHP</div></div><span class="skill-pct">70%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div></div>
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fas fa-database"></i></div><div class="skill-name">MySQL</div></div><span class="skill-pct">72%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="72"></div></div></div>
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fas fa-terminal"></i></div><div class="skill-name">C / Java</div></div><span class="skill-pct">65%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="65"></div></div></div>
+        </div>
+      </div>
+
+      <!-- Tools & Software -->
+      <div data-aos="fade-up">
+        <h3 class="skills-group-title"><i class="fas fa-tools" aria-hidden="true"></i> Tools &amp; Software</h3>
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fab fa-git-alt"></i></div><div class="skill-name">Git &amp; GitHub</div></div><span class="skill-pct">80%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fas fa-vector-square"></i></div><div class="skill-name">Figma</div></div><span class="skill-pct">75%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div></div>
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fas fa-code"></i></div><div class="skill-name">VS Code</div></div><span class="skill-pct">90%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div></div>
+          <div class="skill-card"><div class="skill-top"><div class="skill-name-wrap"><div class="skill-icon"><i class="fas fa-network-wired"></i></div><div class="skill-name">Networking</div></div><span class="skill-pct">65%</span></div><div class="skill-bar-wrap"><div class="skill-bar" data-width="65"></div></div></div>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div data-aos="fade-up">
+        <h3 class="skills-group-title"><i class="fas fa-brain" aria-hidden="true"></i> Soft Skills</h3>
+        <div class="soft-skills-grid">
+          <span class="soft-tag"><i class="fas fa-comments"></i> Communication</span>
+          <span class="soft-tag"><i class="fas fa-users"></i> Teamwork</span>
+          <span class="soft-tag"><i class="fas fa-lightbulb"></i> Problem Solving</span>
+          <span class="soft-tag"><i class="fas fa-chess-king"></i> Leadership</span>
+          <span class="soft-tag"><i class="fas fa-clock"></i> Time Management</span>
+          <span class="soft-tag"><i class="fas fa-search"></i> Critical Thinking</span>
+          <span class="soft-tag"><i class="fas fa-sync-alt"></i> Adaptability</span>
+          <span class="soft-tag"><i class="fas fa-rocket"></i> Fast Learner</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" aria-label="Projects">
+  <div class="max-container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-eyebrow">Projects</div>
+      <h2 class="section-title">Things I've <span>Built</span></h2>
+      <p class="section-subtitle">A selection of projects that demonstrate my skills in web development, design, and problem-solving.</p>
+    </div>
+
+    <div class="projects-filter" role="group" aria-label="Filter projects" data-aos="fade-up">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="web">Web Dev</button>
+      <button class="filter-btn" data-filter="design">UI/UX</button>
+      <button class="filter-btn" data-filter="system">Systems</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <article class="project-card" data-cat="system" data-title="Boarding House Rental Management System" data-desc="A web-based system for managing tenants, rooms, reservations, payments, and maintenance." data-tech="HTML, CSS, JavaScript, PHP, SQL" data-status="Completed" data-icon="book" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-img">
+          <img src="assets/images/bhrms.png" alt="Boarding House Rental Management System"/>
+          <div class="project-overlay">
+            <div class="overlay-actions">
+              <button class="overlay-btn" data-modal aria-label="View project details"><i class="fas fa-expand" aria-hidden="true"></i> Details</button>
+              <a href="https://bhrmsystem.com/php/login.php" class="overlay-btn" aria-label="View live demo" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Live</a>
+            </div>
+          </div>
+        </div>
+        <span class="project-status-badge status-completed">Completed</span>
+        <div class="project-body">
+          <h3 class="project-title">Boarding House Rental Management System</h3>
+          <p class="project-desc">A web-based system for managing tenants, rooms, reservations, payments, and maintenance.</p>
+          <div class="tech-badges">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">JavaScript</span>
+            <span class="tech-badge">PHP</span>
+            <span class="tech-badge">SQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://bhrmsystem.com/php/login.php" class="btn btn-ghost btn-sm" style="padding:6px 14px; font-size:0.8rem;" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card" data-cat="system" data-title="Jojo's Snack Corner POS System" data-desc="A POS system with AI-powered sales forecasting, inventory management, and transaction tracking for Jojo's Snack Corner." data-tech="HTML, CSS, JavaScript, Python, PHP, SQL" data-status="In Progress" data-icon="shopping-cart" data-aos="fade-up">
+        <div class="project-img">
+          <!-- <img src="assets/images/project1.jpg" alt="E-Commerce Website" /> -->
+          <img src="assets/images/jojo.png" alt="Jojo's Snack Corner POS System"/>
+          <div class="project-overlay">
+            <div class="overlay-actions"> 
+              <button class="overlay-btn" data-modal aria-label="View project details"><i class="fas fa-expand" aria-hidden="true"></i> Details</button>
+              <a href="https://jojo.ccsflow.com/index.php" class="overlay-btn" aria-label="View live demo" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Live</a>
+            </div>
+          </div>
+        </div>
+        <span class="project-status-badge status-progress">In Progress</span>
+        <div class="project-body">
+          <h3 class="project-title">Jojo's Snack Corner POS System</h3>
+          <p class="project-desc">A POS system with AI-powered sales forecasting, inventory management, and transaction tracking for Jojo's Snack Corner.</p>
+          <div class="tech-badges">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">JavaScript</span>
+            <span class="tech-badge">PHP</span>
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">SQL</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn btn-ghost btn-sm" target="_blank" rel="noopener" aria-label="GitHub repository" style="padding:6px 14px; font-size:0.8rem;">
+              <i class="fab fa-github" aria-hidden="true"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card" data-cat="system" data-title="Gym Membership Management System" data-desc="A web-based system for managing gym memberships, members, payments, and attendance." data-tech="HTML, CSS, JavaScript, PHP, SQL" data-status="Completed" data-icon="book" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-img">
+          <img src="assets/images/gym.png" alt="Gym Membership Management System"/>
+          <div class="project-overlay">
+            <div class="overlay-actions">
+              <button class="overlay-btn" data-modal aria-label="View project details"><i class="fas fa-expand" aria-hidden="true"></i> Details</button>
+              <a href="http://localhost/Gym%20Membership%20System/index.php" class="overlay-btn" aria-label="View live demo" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Live</a>
+            </div>
+          </div>
+        </div>
+        <span class="project-status-badge status-completed">Completed</span>
+        <div class="project-body">
+          <h3 class="project-title">Gym Membership Management System</h3>
+          <p class="project-desc">A web-based system for managing gym memberships, members, payments, and attendance.</p>
+          <div class="tech-badges">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">JavaScript</span>
+            <span class="tech-badge">PHP</span>
+            <span class="tech-badge">SQL</span>
+          </div>
+          <div class="project-links">
+            <a href="http://localhost/Gym%20Membership%20System/index.php" class="btn btn-ghost btn-sm" style="padding:6px 14px; font-size:0.8rem;" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card" data-cat="web" data-title="Personal Portfolio Website" data-desc="This very portfolio — designed and built from scratch with vanilla HTML, CSS, and JavaScript, featuring a dark theme, animations, and fully responsive layout." data-tech="HTML, CSS, JavaScript" data-status="Completed" data-icon="laptop-code" data-aos="fade-up">
+        <div class="project-img">
+          <img src="assets/images/portfolio.png" alt="Personal Portfolio Website"/>
+          <div class="project-overlay">
+            <div class="overlay-actions">
+              <button class="overlay-btn" data-modal aria-label="View project details"><i class="fas fa-expand" aria-hidden="true"></i> Details</button>
+            </div>
+          </div>
+        </div>
+        <span class="project-status-badge status-completed">Completed</span>
+        <div class="project-body">
+          <h3 class="project-title">Personal Portfolio Website</h3>
+          <p class="project-desc">This portfolio — built from scratch with vanilla HTML, CSS, and JS, with custom animations and dark theme.</p>
+          <div class="tech-badges">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn btn-ghost btn-sm" style="padding:6px 14px; font-size:0.8rem;" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 5 -->
+      <article class="project-card" data-cat="design" data-title="Mobile App UI Design" data-desc="High-fidelity UI/UX prototype for a fitness tracking mobile application designed in Figma, featuring onboarding flows, dashboard, and workout screens." data-tech="Figma,Prototyping,User Research" data-status="Completed" data-icon="mobile-alt" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-img">
+          <img src="assets/images/nutritrack.png" alt="NutriTrack Mobile UI"/>
+          <div class="project-overlay">
+            <div class="overlay-actions">
+              <button class="overlay-btn" data-modal aria-label="View project details"><i class="fas fa-expand" aria-hidden="true"></i> Details</button>
+              <a href="https://www.figma.com/proto/ipbBXQ98kN2MQpnGTHPVIE/Untitled?node-id=121-34&starting-point-node-id=121%3A34&t=tMPWofqoWYHng0lM-1" class="overlay-btn" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Figma</a>
+            </div>
+          </div>
+        </div>
+        <span class="project-status-badge status-completed">Completed</span>
+        <div class="project-body">
+          <h3 class="project-title">NutriTrack Mobile UI</h3>
+          <p class="project-desc">High-fidelity Figma prototype for a fitness app — onboarding, dashboard, and workout screens.</p>
+          <div class="tech-badges">
+            <span class="tech-badge">Figma</span>
+            <span class="tech-badge">Prototyping</span>
+            <span class="tech-badge">UX Research</span>
+          </div>
+          <div class="project-links">
+            <a href="https://www.figma.com/proto/ipbBXQ98kN2MQpnGTHPVIE/Untitled?node-id=121-34&starting-point-node-id=121%3A34&t=tMPWofqoWYHng0lM-1" class="btn btn-ghost btn-sm" style="padding:6px 14px; font-size:0.8rem;" target="_blank" rel="noopener"><i class="fab fa-figma"></i> Figma</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 6 -->
+      <article class="project-card" data-cat="web" data-title="Student Grade Portal" data-desc="A web-based grade management portal allowing instructors to input, compute, and export student grades with role-based access for students and faculty." data-tech="PHP,MySQL,JavaScript,Bootstrap-free CSS" data-status="Completed" data-icon="chart-bar" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-img">
+          <i class="fas fa-laptop-code project-img-icon" aria-hidden="true"></i>
+          <div class="project-overlay">
+            <div class="overlay-actions">
+              <button class="overlay-btn" data-modal><i class="fas fa-expand"></i> Details</button>
+            </div>
+          </div>
+        </div>
+        <span class="project-status-badge status-completed">Completed</span>
+        <div class="project-body">
+          <h3 class="project-title">Student Grade Portal</h3>
+          <p class="project-desc">Web-based grade management with role-based access for faculty and students, plus CSV export.</p>
+          <div class="tech-badges">
+            <span class="tech-badge">PHP</span>
+            <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn btn-ghost btn-sm" style="padding:6px 14px; font-size:0.8rem;" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Project Modal -->
+<div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3 class="modal-title" id="modal-title">Project Title</h3>
+      <button class="modal-close" aria-label="Close modal"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-img">
+        <img src="" alt="" style="display:none;"/>
+        <i class="fas fa-code modal-icon" aria-hidden="true"></i>
+      </div>
+      <p class="modal-desc" style="color:var(--text-secondary); font-size:.9rem; line-height:1.7; margin-bottom:14px;"></p>
+      <div style="margin-bottom:16px;">
+        <div style="font-size:.75rem; font-family:var(--font-mono); color:var(--accent); letter-spacing:1.5px; text-transform:uppercase; margin-bottom:8px;">Technologies</div>
+        <div class="modal-tech tech-badges"></div>
+      </div>
+      <div style="margin-bottom:16px;">
+        <div style="font-size:.75rem; font-family:var(--font-mono); color:var(--accent); letter-spacing:1.5px; text-transform:uppercase; margin-bottom:6px;">Status</div>
+        <div class="modal-status" style="font-size:.9rem; color:var(--text-primary); font-weight:600;"></div>
+      </div>
+      <div class="modal-links" style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" aria-label="Gallery">
+  <div class="max-container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-eyebrow">Gallery</div>
+      <h2 class="section-title">Moments &amp; <span>Memories</span></h2>
+      <p class="section-subtitle">A glimpse into my school life, organizational work, and community involvement.</p>
+    </div>
+
+    <div class="gallery-filter" role="group" aria-label="Filter gallery" data-aos="fade-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="personal">Personal</button>
+      <button class="filter-btn" data-filter="school">School</button>
+      <button class="filter-btn" data-filter="org">Organizational</button>
+      <button class="filter-btn" data-filter="community">Community</button>
+    </div>
+
+    <div class="gallery-grid" data-aos="fade-up">
+      <!-- Gallery items — replace gallery-placeholder-img divs with <img> tags pointing to your actual photos -->
+      <div class="gallery-item" data-cat="community" role="button" tabindex="0" aria-label="School activity photo 1">
+        <img src="assets/images/socialization.jpg" alt="Socialization"/>
+        <div class="gallery-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>CIT-U Socialization 2024</span></div>
+      </div>
+      <div class="gallery-item" data-cat="school" role="button" tabindex="0" aria-label="Personal photo 1">
+        <img src="assets/images/presentation.jpg" alt="System Presentation"/>
+        <div class="gallery-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>System Presentation</span></div>
+      </div>
+      <div class="gallery-item" data-cat="org" role="button" tabindex="0" aria-label="Org activity photo">
+        <img src="assets/images/leadership_training.jpg" alt="Leadership Training"/>
+        <div class="gallery-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Leadership Training 2025</span></div>
+      </div>
+      <div class="gallery-item" data-cat="school" role="button" tabindex="0" aria-label="Community activity photo">
+        <img src="assets/images/parangal.jpg" alt="Parangal"/>
+        <div class="gallery-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>CIT-U Parangal 2025</span></div>
+      </div>
+      <div class="gallery-item" data-cat="school" role="button" tabindex="0" aria-label="School activity photo 2">
+        <img src="assets/images/final_defense.jpg" alt="Final Defense"/>
+        <div class="gallery-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Final Defense</span></div>
+      </div>
+      <div class="gallery-item" data-cat="personal" role="button" tabindex="0" aria-label="Personal photo 2">
+        <img src="assets/images/meeting.jpg" alt="Meeting"/>
+        <div class="gallery-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Meeting sa Jabee</span></div>
+      </div>
+      <div class="gallery-item" data-cat="personal" role="button" tabindex="0" aria-label="Org activity photo 2">
+        <img src="assets/images/convocation.jpg" alt="Honors' Convocation"/>
+        <div class="gallery-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Honors' Convocation</span></div>
+      </div>
+      <div class="gallery-item" data-cat="school" role="button" tabindex="0" aria-label="Community activity photo 2">
+        <img src="assets/images/fifty_percent.jpg" alt="50% Presentation"/>
+        <div class="gallery-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>50% Presentation</span></div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo lightbox">
+      <button class="lightbox-close" aria-label="Close lightbox"><i class="fas fa-times" aria-hidden="true"></i></button>
+      <img class="lightbox-img" src="" alt="Gallery photo enlarged" />
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATES ===== -->
+<section id="certificates" aria-label="Certificates and Achievements">
+  <div class="max-container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-eyebrow">Certificates</div>
+      <h2 class="section-title">Recognition &amp; <span>Credentials</span></h2>
+      <p class="section-subtitle">Trainings, seminars, workshops, and awards that mark my continuous growth.</p>
+    </div>
+
+    <div class="cert-grid">
+
+      <div class="cert-card" data-aos="fade-up">
+        <div class="cert-preview"><img src="assets/images/honorable.jpg" alt="Honorable Mention"/></div>
+        <div class="cert-body">
+          <div class="cert-type">Academic Award</div>
+          <div class="cert-title">Honorable Mention — 2nd Year</div>
+          <div class="cert-org">De La Salle John Bosco College</div>
+          <div class="cert-date">February 2026</div>
+          <a href="assets/images/honorable.jpg" class="btn btn-ghost" style="padding:6px 16px; font-size:0.8rem;" target="_blank" rel="noopener" aria-label="View certificate">
+            <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="cert-preview"><img src="assets/images/academic_achiever.jpg" alt="Academic Achiever"/></div>
+        <div class="cert-body">
+          <div class="cert-type">Academic Award</div>
+          <div class="cert-title">Academic Achiever — 1st Year</div>
+          <div class="cert-org">Cebu Institute of Technology University</div>
+          <div class="cert-date">May 2025</div>
+          <a href="assets/images/academic_achiever.jpg" class="btn btn-ghost" style="padding:6px 16px; font-size:0.8rem;" target="_blank" rel="noopener" aria-label="View certificate">
+            <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="cert-card" data-aos="fade-up">
+        <div class="cert-preview"><img src="assets/images/honor.jpg" alt="With Honors"/></div>
+        <div class="cert-body">
+          <div class="cert-type">Academic Award</div>
+          <div class="cert-title">With Honors (3rd Quarter)</div>
+          <div class="cert-org">De La Salle John Bosco College</div>
+          <div class="cert-date">March 2024</div>
+          <a href="assets/images/honor.jpg" class="btn btn-ghost" style="padding:6px 16px; font-size:0.8rem;" target="_blank" rel="noopener" aria-label="View certificate">
+            <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="cert-preview"><div class="cert-icon-wrap"><i class="fas fa-trophy" aria-hidden="true"></i></div></div>
+        <div class="cert-body">
+          <div class="cert-type">Academic Award</div>
+          <div class="cert-title">Dean's Lister — 1st Year</div>
+          <div class="cert-org">Cebu Institute of Technology University</div>
+          <div class="cert-date">December 2024</div>
+          <a href="#" class="btn btn-ghost" style="padding:6px 16px; font-size:0.8rem;" target="_blank" rel="noopener" aria-label="View certificate">
+            <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="cert-preview"><div class="cert-icon-wrap"><i class="fab fa-html5" aria-hidden="true"></i></div></div>
+        <div class="cert-body">
+          <div class="cert-type">Certificate</div>
+          <div class="cert-title">Responsive Web Design Certificate</div>
+          <div class="cert-org">freeCodeCamp</div>
+          <div class="cert-date">August 2023</div>
+          <a href="#" class="btn btn-ghost" style="padding:6px 16px; font-size:0.8rem;" target="_blank" rel="noopener" aria-label="View certificate">
+            <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="cert-preview"><div class="cert-icon-wrap"><i class="fas fa-medal" aria-hidden="true"></i></div></div>
+        <div class="cert-body">
+          <div class="cert-type">Competition Award</div>
+          <div class="cert-title">Best in Web Design — IT Skills Olympiad</div>
+          <div class="cert-org">Regional IT Skills Competition</div>
+          <div class="cert-date">October 2023</div>
+          <a href="#" class="btn btn-ghost" style="padding:6px 16px; font-size:0.8rem;" target="_blank" rel="noopener" aria-label="View certificate">
+            <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESUME ===== -->
+<section id="resume" aria-label="Resume">
+  <div class="max-container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-eyebrow">Resume</div>
+      <h2 class="section-title">Experience &amp; <span>Background</span></h2>
+      <p class="section-subtitle">A summary of my professional background, internship experience, and references.</p>
+    </div>
+
+    <div class="resume-layout">
+      <div data-aos="fade-right">
+
+        <!-- Work Experience -->
+        <div class="resume-section">
+          <h3 class="resume-section-title"><i class="fas fa-briefcase" aria-hidden="true"></i> Work Experience</h3>
+          <div class="resume-item">
+            <div class="resume-item-title">Freelance Web Developer</div>
+            <div class="resume-item-sub">Self-Employed</div>
+            <div class="resume-item-period"><i class="fas fa-calendar-alt" aria-hidden="true"></i> January 2024 – Present</div>
+            <div class="resume-item-desc">Designed and developed custom websites for small businesses and individuals. Handled client communication, project planning, and deployment.</div>
+          </div>
+          <div class="resume-item">
+            <div class="resume-item-title">Web Development Volunteer</div>
+            <div class="resume-item-sub">Placeholder NGO · Bislig City</div>
+            <div class="resume-item-period"><i class="fas fa-calendar-alt" aria-hidden="true"></i> June 2025 – December 2025</div>
+            <div class="resume-item-desc">Maintained and improved the organization's website, implemented new features, and trained staff on basic content management.</div>
+          </div>
+        </div>
+
+        <!-- Internship -->
+        <div class="resume-section">
+          <h3 class="resume-section-title"><i class="fas fa-user-tie" aria-hidden="true"></i> Internship / OJT</h3>
+          <div class="resume-item">
+            <div class="resume-item-title">IT Intern — Web Development Track</div>
+            <div class="resume-item-sub">TechCorp Philippines · Makati</div>
+            <div class="resume-item-period"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Summer 2024 (Planned)</div>
+            <div class="resume-item-desc">Upcoming on-the-job training focused on frontend web development, collaborating with senior developers on real production projects.</div>
+          </div>
+        </div>
+
+        <!-- References -->
+        <div class="resume-section">
+          <h3 class="resume-section-title"><i class="fas fa-users" aria-hidden="true"></i> References</h3>
+          <div class="ref-card">
+            <div class="ref-name">Dr. Jose Rizal</div>
+            <div class="ref-role">Program Chair, College of IT</div>
+            <div class="ref-contact"><i class="fas fa-envelope" aria-hidden="true"></i> joserizal@university.edu.ph</div>
+          </div>
+          <div class="ref-card">
+            <div class="ref-name">Prof. Lawrence Libar</div>
+            <div class="ref-role">Web Technologies Instructor</div>
+            <div class="ref-contact"><i class="fas fa-envelope" aria-hidden="true"></i> libar@dlsjbc.edu.ph</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Download card -->
+      <div data-aos="fade-left">
+        <div class="download-resume-card">
+          <div class="resume-doc-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div>
+          <h3>Full Resume</h3>
+          <p>Download my complete resume including education, skills, experience, and references in PDF format.</p>
+          <a href="assets/resume/resume.pdf" class="btn btn-primary" download aria-label="Download Resume PDF" style="width:100%; justify-content:center;">
+            <i class="fas fa-download" aria-hidden="true"></i> Download Resume PDF
+          </a>
+          <div style="margin-top:16px; font-size:0.75rem; color:var(--text-muted); font-family:var(--font-mono);">
+            Last updated: <span id="last-updated"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" aria-label="Contact">
+  <div class="max-container">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-eyebrow">Contact</div>
+      <h2 class="section-title">Let's <span>Connect</span></h2>
+      <p class="section-subtitle">Got a project in mind, want to collaborate, or just want to say hi? My inbox is always open.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div data-aos="fade-right">
+        <h3>Get In Touch</h3>
+        <p>I'm currently open to internship opportunities, freelance projects, and collaborative school projects. Feel free to reach out through any channel below.</p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">gvincel.06@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+            <div>
+              <div class="contact-item-label">Mobile</div>
+              <div class="contact-item-value">09453447920</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-value">P5 Caramcam, Mangagoy, Bislig City</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links" aria-label="Social media links">
+          <a href="https://www.facebook.com/gvincel.06" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/gio-vince-lingaya-19408841a/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="https://github.com/gvincel" class="social-link" aria-label="Github" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter/X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com/giolingaya/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="map-placeholder" role="region" aria-label="Location map">
+          <iframe
+          src="https://maps.google.com/maps?q=8.19114500129582,126.35371429568345&z=17&output=embed&iwloc=near"
+          width="100%"
+          height="250"
+          style="border:0; border-radius:14px; display:block;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title="My location in Bislig City, Philippines">
+        </iframe>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div data-aos="fade-left">
+        <div class="contact-form-wrap">
+          <h4 style="font-family:var(--font-display); font-size:1.1rem; font-weight:700; margin-bottom:20px;">Send a Message</h4>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" class="form-control" placeholder="Juan dela Cruz" required autocomplete="name" aria-required="true" />
+                <div class="field-error" role="alert">This field is required.</div>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="contact-email" name="email" class="form-control" placeholder="you@email.com" required autocomplete="email" aria-required="true" />
+                <div class="field-error" role="alert">Enter a valid email address.</div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-subject" name="subject" class="form-control" placeholder="Project Collaboration / Internship Inquiry" required aria-required="true" />
+              <div class="field-error" role="alert">This field is required.</div>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" class="form-control" rows="5" placeholder="Tell me about your project, opportunity, or just say hi..." required aria-required="true"></textarea>
+              <div class="field-error" role="alert">This field is required.</div>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary btn-submit" aria-label="Send message">
+                <span class="btn-text"><i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message</span>
+                <div class="spinner" aria-hidden="true"></div>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="max-container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">GL.</a>
+        <p>BS Information Technology student passionate about building elegant, functional web experiences. Open to collaborations, internships, and new ideas.</p>
+        <div class="social-links" style="margin-top:16px;" aria-label="Footer social media links">
+          <a href="https://www.facebook.com/gvincel.06" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/gio-vince-lingaya-19408841a/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="https://github.com/gvincel" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com/giolingaya/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>More</h4>
+        <ul>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="assets/resume/resume.pdf" download>Download CV</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="current-year"></span> Gio Lingaya. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-to-top" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
